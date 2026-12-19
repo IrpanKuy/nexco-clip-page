@@ -111,23 +111,18 @@ export function HeroSection() {
                   type="button"
                   onClick={() => setIsVideoPlaying(true)}
                   aria-label="Putar video demo YouTube Nexco Clip"
-                  className="group relative flex h-full w-full cursor-pointer items-center justify-center overflow-hidden bg-[#09090B] text-left"
+                  className="group absolute inset-0 flex h-full w-full cursor-pointer items-center justify-center overflow-hidden bg-[#09090B]"
                 >
                   <img
                     src={youtubeThumbnailUrl}
-                    alt="Video Demo Nexco Clip"
-                    className="h-full w-full object-cover opacity-80 transition-transform duration-500 group-hover:scale-[1.02]"
+                    alt="Thumbnail Video Demo Nexco Clip"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/25" />
+                  <div className="pointer-events-none absolute inset-0 bg-black/15 transition-colors duration-300 group-hover:bg-black/25" />
 
-                  <div className="relative z-10 flex flex-col items-center gap-3 px-4 text-center">
-                    <span className="flex h-16 w-16 items-center justify-center rounded-full bg-[#FF6B00] text-black shadow-[0_0_40px_rgba(255,107,0,0.65)] transition-transform duration-200 group-hover:scale-110 sm:h-20 sm:w-20">
-                      <Play className="ml-1 h-7 w-7 fill-black sm:h-8 sm:w-8" />
-                    </span>
-                    <span className="rounded-full border border-white/15 bg-black/75 px-4 py-1.5 text-xs font-semibold text-[#F4F4F5] backdrop-blur-md sm:text-sm">
-                      Klik untuk Tonton Video Demo di YouTube
-                    </span>
-                  </div>
+                  <span className="relative z-10 flex h-16 w-16 items-center justify-center rounded-full bg-[#FF6B00]/95 text-black shadow-[0_12px_36px_rgba(0,0,0,0.55),0_0_28px_rgba(255,107,0,0.55)] ring-4 ring-black/25 transition-all duration-200 group-hover:scale-110 group-hover:bg-[#FF8A1F] sm:h-20 sm:w-20">
+                    <Play className="ml-1 h-7 w-7 fill-black sm:h-8 sm:w-8" />
+                  </span>
                 </button>
               )}
             </div>
